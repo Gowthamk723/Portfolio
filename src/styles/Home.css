@@ -1,0 +1,106 @@
+.home-container {
+  background: linear-gradient(135deg, #0a0f1f, #111827);
+  color: #ffffff;
+  text-align: center;
+  padding: 150px 30px;
+  
+  /* min-height: 100vh; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-size: 300% 300%;
+  animation: homeBgAnimation 12s ease infinite;
+}
+
+@keyframes homeBgAnimation {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.home-container h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 60px;
+  margin-bottom: 20px;
+  text-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+}
+
+.highlight {
+  color: #00eaff;
+  font-weight: 700;
+}
+
+.home-container h2 {
+  color: #dfe6e9;
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 300;
+}
+
+.home-container .description {
+  max-width: 600px;
+  font-size: 20px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.social-links {
+  margin-bottom: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.icon-link {
+  color: #ffffff;
+  transition: 0.3s ease;
+  font-size: 28px;
+}
+
+.icon-link:hover {
+  color: #00eaff;
+  transform: translateY(-4px) scale(1.12);
+  text-shadow: 0px 0px 12px #00eaff;
+}
+
+.cta-group {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 15px 35px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background-color: #00eaff;
+  color: #1e2e3e;
+  box-shadow: 0 5px 12px rgba(0, 234, 255, 0.4);
+}
+
+.primary-btn:hover {
+  background-color: #00d0e0;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 234, 255, 0.7);
+}
+
+.secondary-btn {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ff9ff3;
+}
+
+.secondary-btn:hover {
+  background-color: rgba(255, 159, 243, 0.1);
+  border-color: #ff9ff3;
+  transform: translateY(-3px);
+  box-shadow: 0 0 10px rgba(255,159,243,0.5);
+}
